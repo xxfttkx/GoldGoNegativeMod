@@ -1,0 +1,7 @@
+F:\Code\Java\GoldGoNegativeMod\src\GoldGoNegativeMod.java
+F:\Code\Java\GoldGoNegativeMod\src\patches\LoseGoldPatch.java
+F:\Code\Java\GoldGoNegativeMod\src\patches\PurchaseCardNegativePatch.java
+F:\Code\Java\GoldGoNegativeMod\src\patches\PurchasePotionNegativePatch.java
+F:\Code\Java\GoldGoNegativeMod\src\patches\PurchasePurgeNegativePatch.java
+F:\Code\Java\GoldGoNegativeMod\src\patches\PurchaseRelicNegativePatch.java
+F:\Code\Java\GoldGoNegativeMod\src\patches\ReflectionHelper.java
